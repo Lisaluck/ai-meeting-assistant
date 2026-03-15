@@ -1,0 +1,53 @@
+=== SAMPLE TRANSCRIPT OUTPUT ===
+Meeting: Q1 Planning Meeting
+Date: 2025-01-15
+Platform: Google Meet
+Duration: ~4 minutes
+
+─── FULL TRANSCRIPT ───────────────────────────────────────────────────────────
+Good morning everyone, let's get started with the Q1 planning meeting.
+Good morning! Ready to go.
+Morning all. Quick note — Sarah won't be joining today.
+Understood. Let's proceed. First agenda item is the product roadmap for Q1.
+We've reviewed the backlog. Top priorities are the dashboard redesign, API v2, and the onboarding flow improvements.
+Agreed. The dashboard redesign should be our primary focus. What's the current timeline estimate?
+Design is 80% done. Engineering estimates 3 weeks for implementation.
+Good. Let's target a release by end of February. Raj, can you own that?
+Yes, I'll take ownership of the dashboard. I'll set up a tracking doc by tomorrow.
+Perfect. Next is budget review. Our Q4 spend was 12% under budget.
+That's great news. We're proposing to roll that over into Q1 for the new AI integrations.
+Approved. Finance team will need the detailed breakdown by Friday. Priya, please handle that.
+Will do — I'll send it before Friday noon.
+Any blockers or risks to flag?
+One risk — the third-party API we depend on for payments has a scheduled maintenance window in mid-January. Could affect the API v2 timeline.
+Let's have a contingency plan. Raj, work with the DevOps team on that.
+Understood, I'll loop in DevOps by end of day.
+Great. Last item — team hiring. We're approved for 2 new backend engineers.
+Interviews are already scheduled for next week.
+Excellent. Any final questions?
+All clear from my side.
+Perfect. Thanks everyone. Next meeting is scheduled for January 21st. Have a great week!
+
+─── SPEAKER-WISE TRANSCRIPT ───────────────────────────────────────────────────
+[00:00:05] Speaker A: Good morning everyone, let's get started with the Q1 planning meeting.
+[00:00:12] Speaker B: Good morning! Ready to go.
+[00:00:15] Speaker C: Morning all. Quick note — Sarah won't be joining today.
+[00:00:22] Speaker A: Understood. Let's proceed. First agenda item is the product roadmap for Q1.
+[00:00:35] Speaker B: We've reviewed the backlog. Top priorities are the dashboard redesign, API v2, and the onboarding flow improvements.
+[00:01:02] Speaker A: Agreed. The dashboard redesign should be our primary focus. What's the current timeline estimate?
+[00:01:15] Speaker C: Design is 80% done. Engineering estimates 3 weeks for implementation.
+[00:01:28] Speaker A: Good. Let's target a release by end of February. Raj, can you own that?
+[00:01:38] Speaker B: Yes, I'll take ownership of the dashboard. I'll set up a tracking doc by tomorrow.
+[00:01:50] Speaker A: Perfect. Next is budget review. Our Q4 spend was 12% under budget.
+[00:02:05] Speaker C: That's great news. We're proposing to roll that over into Q1 for the new AI integrations.
+[00:02:18] Speaker A: Approved. Finance team will need the detailed breakdown by Friday. Priya, please handle that.
+[00:02:30] Speaker C: Will do — I'll send it before Friday noon.
+[00:02:40] Speaker A: Any blockers or risks to flag?
+[00:02:48] Speaker B: One risk — the third-party API we depend on for payments has a scheduled maintenance window in mid-January.
+[00:03:02] Speaker A: Let's have a contingency plan. Raj, work with the DevOps team on that.
+[00:03:12] Speaker B: Understood, I'll loop in DevOps by end of day.
+[00:03:20] Speaker A: Great. Last item — team hiring. We're approved for 2 new backend engineers.
+[00:03:35] Speaker C: Interviews are already scheduled for next week.
+[00:03:42] Speaker A: Excellent. Any final questions?
+[00:03:50] Speaker B: All clear from my side.
+[00:03:55] Speaker A: Perfect. Thanks everyone. Next meeting is scheduled for January 21st. Have a great week!

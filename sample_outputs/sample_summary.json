@@ -1,0 +1,62 @@
+{
+  "meeting_id": "meet_a1b2c3d4",
+  "executive_summary": "The Q1 Planning Meeting covered three main areas: product roadmap, budget allocation, and team hiring.\n\nThe team agreed to prioritize the dashboard redesign as the primary Q1 deliverable, targeting end-of-February launch. Raj will own this workstream and set up a tracking document by the next day. API v2 and onboarding improvements were also confirmed as key priorities.\n\nBudget review revealed Q4 spending came in 12% under plan. The surplus was approved for reinvestment into Q1 AI integration efforts. Priya was assigned to provide a detailed breakdown to the Finance team by Friday noon. Additionally, two backend engineering positions were approved, with interviews already scheduled for the following week.",
+  "decisions": [
+    {
+      "decision": "Dashboard redesign is top Q1 priority with end-of-February target",
+      "context": "Agreed by team after reviewing Q4 backlog"
+    },
+    {
+      "decision": "Q4 budget surplus approved for Q1 AI integrations",
+      "context": "12% underspend in Q4 rolled forward"
+    },
+    {
+      "decision": "Two backend engineer hires approved",
+      "context": "Headcount approved to support API v2 development"
+    }
+  ],
+  "action_items": [
+    {
+      "task": "Set up dashboard redesign tracking document",
+      "owner": "Raj",
+      "deadline": "Tomorrow"
+    },
+    {
+      "task": "Provide Q4 budget breakdown to Finance team",
+      "owner": "Priya",
+      "deadline": "Friday noon"
+    },
+    {
+      "task": "Create contingency plan for payment API maintenance window",
+      "owner": "Raj + DevOps",
+      "deadline": "End of day"
+    },
+    {
+      "task": "Complete backend engineer interviews",
+      "owner": "Priya / HR",
+      "deadline": "Next week"
+    }
+  ],
+  "topic_summary": [
+    {
+      "topic": "Product Roadmap Q1",
+      "summary": "Dashboard redesign, API v2, and onboarding improvements prioritized. Dashboard is top focus with 3-week engineering estimate.",
+      "duration_estimate": "~2 min"
+    },
+    {
+      "topic": "Budget Review",
+      "summary": "Q4 was 12% under budget. Surplus approved for AI integrations. Finance breakdown due Friday.",
+      "duration_estimate": "~1 min"
+    },
+    {
+      "topic": "Risks & Blockers",
+      "summary": "Third-party payment API maintenance window in mid-January is a risk for API v2. Contingency plan to be created.",
+      "duration_estimate": "~1 min"
+    },
+    {
+      "topic": "Team Hiring",
+      "summary": "2 backend engineer roles approved. Interviews scheduled for next week.",
+      "duration_estimate": "~30 sec"
+    }
+  ]
+}
